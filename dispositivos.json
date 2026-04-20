@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Router Principal",
+    "ip": "192.168.0.1",
+    "estado": "activo",
+    "tipo": "router"
+  },
+  {
+    "id": 2,
+    "nombre": "Switch Piso 1",
+    "ip": "192.168.0.2",
+    "estado": "inactivo",
+    "tipo": "switch"
+  },
+  {
+    "id": 3,
+    "nombre": "Play 5",
+    "ip": "198.111.0.211",
+    "estado": "activo",
+    "tipo": "consola"
+  }
+]
