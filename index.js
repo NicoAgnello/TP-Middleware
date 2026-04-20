@@ -3,6 +3,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const fs = require("fs");
 const PATH = "./dispositivos.json";
+
 // Leer
 const cargarDispositivos = () => {
   if (!fs.existsSync(PATH)) return [];
@@ -51,7 +52,6 @@ const validarDispositivo = (req, res, next) => {
 
 // Middlewares
 app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
 app.use(consoleLogs);
 
 // Rutas
